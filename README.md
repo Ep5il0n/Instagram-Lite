@@ -1,6 +1,6 @@
 # InstaLite Web Application
 
-A small Instagram-style app to demo full-stack skills. Spring Boot backend, React/TypeScript frontend. Images are stored on disk, metadata in H2, and new posts show up live on the feed via WebSocket.
+A small Instagram-style app. Spring Boot backend, React/TypeScript frontend. Images are stored on disk, metadata in H2, and new posts show up live on the feed via WebSocket.
 
 ## What it does
 
@@ -82,4 +82,4 @@ Connect with SockJS, subscribe to `/topic/image-posts`.
 - Uploads are synchronous right now — add an in-memory queue first (Blocking queue), RabbitMQ later for scale
 - No pagination on `GET /api/images` yet — needed for infinite scroll
 - Image resizing is ad-hoc — plan to use a proper library
-- No backend tests yet — frontend has some, backend needs integration tests
+- No backend tests yet — frontend has component testing, backend needs integration tests
