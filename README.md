@@ -4,7 +4,7 @@ A small Instagram-style app to demo full-stack skills. Spring Boot backend, Reac
 
 ## What it does
 
-- `GET /api/images` — returns the feed from H2, newest first
+- `GET /api/images` — returns the feed from H2, newest first (currently app preloads some random images)
 - `POST /api/images` — uploads an image with a title and tag, saves it, and broadcasts it
 - Uploaded images are stored on disk and served back as normal URLs
 - New posts are pushed to all connected clients over WebSocket
